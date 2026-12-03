@@ -25,7 +25,6 @@
 - 💻 Focado em **Desenvolvimento Web Full-Stack** (HTML · CSS · JS · Python)
 - 🐍 Experiência com **Python** para análise de dados e automações
 - 📊 Familiaridade com **Pandas, NumPy, Matplotlib** e **Seaborn**
-- 🔍 Buscando minha primeira oportunidade como **estagiário** em desenvolvimento web ou dados
 - 📫 Contato: matheusgoto25@gmail.com
 
 ---
